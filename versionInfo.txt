@@ -1,4 +1,4 @@
-version:9.3
+version:9.6
 popFlag:N
 android7:N
 android8:N
